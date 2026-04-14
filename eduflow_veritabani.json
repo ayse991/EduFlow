@@ -1,0 +1,16 @@
+{
+    "dersler": [
+        {
+            "isim": "MAT",
+            "kredi": 4,
+            "vize": 50.0,
+            "vize_orani": 0.3,
+            "gereken_final": 78.57,
+            "hedef_harf": "CC",
+            "devamsizlik": 0,
+            "devamsizlik_hakki": 5
+        }
+    ],
+    "odevler": [],
+    "program": {}
+}
